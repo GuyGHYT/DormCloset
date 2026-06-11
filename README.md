@@ -41,4 +41,4 @@ DormCloset is my plan to make Rec Room playable again without the need of rec.ne
 Distributed under the GPL-3.0 License. See the 'LICENSE' file for more information
 
 # Other
-Thank you for at least taking the time to look at this. I know i don't have much publicity, but i'm trying as hard as i can to get more people. I am a solo developer who is going through high school and doesnt have much time on their hands. If there's anyone who can endorse this project or contribute to it, please contact me [Here.]()
+Thank you for at least taking the time to look at this. I know i don't have much publicity, but i'm trying as hard as i can to get more people. I am a solo developer who is going through high school and doesnt have much time on their hands. If there's anyone who can endorse this project or contribute to it, please contact me [Here.](https://discord.gg/PAEeNNVS6E)
